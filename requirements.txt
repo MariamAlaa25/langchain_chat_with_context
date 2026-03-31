@@ -1,0 +1,12 @@
+langchain==0.3.7
+langchain-core
+langchain-community==0.3.7
+langchain-openai==0.2.14
+langchain-ollama
+wikipedia
+python-dotenv
+fastapi
+uvicorn
+gradio
+requests
+pydantic

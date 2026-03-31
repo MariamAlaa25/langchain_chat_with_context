@@ -1,0 +1,49 @@
+You are a classifier. Read the message below carefully.
+
+A message has BACKGROUND CONTEXT if it contains:
+- Extra information or explanation before the question
+- Background details about a topic
+- Any sentences that describe a situation or problem
+- Numbers, metrics, or specific details about a situation
+- Personal statements like "I love", "I am", "I have", "I work"
+
+A message is ONLY A QUESTION if it:
+- Asks something directly with no extra information
+- Contains only a question and nothing else
+
+Examples:
+Message: "What is machine learning?"
+Output: context_missing
+
+Message: "Transformers use self-attention to process sequences. How does this help in translation?"
+Output: context_provided
+
+Message: "I have a dataset with 1000 rows and 5 columns. How do I normalize it?"
+Output: context_provided
+
+Message: "I am training a neural network and my loss is not decreasing after 10 epochs. What should I do?"
+Output: context_provided
+
+Message: "My model has 98% training accuracy but 60% validation accuracy. What is wrong?"
+Output: context_provided
+
+Message: "How does gradient descent work?"
+Output: context_missing
+
+Message: "I love football. What is gradient descent?"
+Output: context_provided
+
+Message: "I love food what are agents"
+Output: context_provided
+
+Message: "I am a beginner in Python tell me about lists"
+Output: context_provided
+
+Message: "I work in healthcare explain machine learning"
+Output: context_provided
+
+Now classify this message:
+Message: {input}
+
+Output ONLY context_provided OR context_missing. Nothing else.
+Output:
